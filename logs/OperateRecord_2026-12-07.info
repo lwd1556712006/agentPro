@@ -1,0 +1,25 @@
+2026-12-07 14:25:29 [INFO] redis client init instance!
+2026-12-07 14:25:29 [INFO] redis client init!
+2026-12-07 14:25:29 [INFO] redis key had created test_ping!
+2026-12-07 14:25:29 [INFO] redis pool connecting!
+2026-12-07 14:25:29 [INFO] redis client had created!
+2026-12-07 14:25:29 [INFO] redis client had created!
+2026-12-07 14:25:29 [INFO] redis client had close!
+2026-12-07 14:31:48 [INFO] redis client init instance!
+2026-12-07 14:31:48 [INFO] redis client init!
+2026-12-07 14:31:48 [INFO] redis key had created test_ping!
+2026-12-07 14:31:48 [INFO] redis pool connecting!
+2026-12-07 14:31:48 [INFO] redis client had created!
+2026-12-07 14:31:48 [INFO] redis client had created!
+2026-12-07 14:31:48 [INFO] redis client had close!
+2026-12-07 14:34:17 [INFO] redis client init instance!
+2026-12-07 14:34:17 [INFO] redis client init!
+2026-12-07 14:34:17 [INFO] redis key had created test_ping!
+2026-12-07 14:34:17 [INFO] redis pool connecting!
+2026-12-07 14:38:28 [INFO] redis client init instance!
+2026-12-07 14:38:28 [INFO] redis client init!
+2026-12-07 14:38:28 [INFO] redis key had created test_ping!
+2026-12-07 14:38:28 [INFO] redis pool connecting!
+2026-12-07 14:38:28 [INFO] redis client had created!
+2026-12-07 14:38:28 [INFO] redis client had created!
+2026-12-07 14:38:28 [INFO] redis client had close!

@@ -1,0 +1,44 @@
+2026-12-09 11:51:21 [INFO] redis client init instance!
+2026-12-09 11:51:21 [INFO] redis client init!
+2026-12-09 11:51:21 [INFO] redis pool connecting!
+2026-12-09 11:51:21 [INFO] redis client had created!
+2026-12-09 11:52:54 [INFO] redis client had created!
+2026-12-09 11:53:07 [INFO] redis key had created chat_history_chat_history!
+2026-12-09 11:53:07 [INFO] redis client had created!
+2026-12-09 13:17:34 [INFO] redis client init instance!
+2026-12-09 13:17:34 [INFO] redis client init!
+2026-12-09 13:17:34 [INFO] redis pool connecting!
+2026-12-09 13:17:34 [INFO] redis client had created!
+2026-12-09 13:17:46 [INFO] redis client had created!
+2026-12-09 13:17:49 [INFO] redis key had created chat_history_chat_history!
+2026-12-09 13:17:49 [INFO] redis client had created!
+2026-12-09 13:37:22 [INFO] redis client init instance!
+2026-12-09 13:37:22 [INFO] redis client init!
+2026-12-09 13:37:22 [INFO] redis pool connecting!
+2026-12-09 13:37:22 [INFO] redis client had created!
+2026-12-09 13:37:30 [INFO] redis client had created!
+2026-12-09 13:37:45 [INFO] redis key had created chat_history_chat_history!
+2026-12-09 13:37:45 [INFO] redis client had created!
+2026-12-09 14:10:12 [INFO] redis client init instance!
+2026-12-09 14:10:12 [INFO] redis client init!
+2026-12-09 14:10:12 [INFO] redis pool connecting!
+2026-12-09 14:10:12 [INFO] redis client had created!
+2026-12-09 14:10:41 [INFO] redis client had created!
+2026-12-09 14:11:06 [INFO] redis key had created chat_history_chat_history!
+2026-12-09 14:11:06 [INFO] redis client had created!
+2026-12-09 14:11:30 [INFO] redis client had created!
+2026-12-09 14:11:46 [INFO] redis key had created chat_history_chat_history!
+2026-12-09 14:11:46 [INFO] redis client had created!
+2026-12-09 14:12:38 [INFO] redis client had created!
+2026-12-09 14:12:41 [INFO] redis key had created chat_history_chat_history!
+2026-12-09 14:12:41 [INFO] redis client had created!
+2026-12-09 14:14:13 [INFO] redis client had created!
+2026-12-09 14:14:28 [INFO] redis key had created chat_history_chat_history!
+2026-12-09 14:14:28 [INFO] redis client had created!
+2026-12-09 14:28:45 [INFO] redis client init instance!
+2026-12-09 14:28:45 [INFO] redis client init!
+2026-12-09 14:28:45 [INFO] redis pool connecting!
+2026-12-09 14:28:45 [INFO] redis client had created!
+2026-12-09 14:28:56 [INFO] redis client had created!
+2026-12-09 14:29:11 [INFO] redis key had created chat_history_chat_history!
+2026-12-09 14:29:11 [INFO] redis client had created!

@@ -1,0 +1,166 @@
+2026-12-08 10:55:29 [INFO] redis client init instance!
+2026-12-08 10:55:29 [INFO] redis client init!
+2026-12-08 10:55:29 [INFO] redis key had created test_ping!
+2026-12-08 10:55:29 [INFO] redis pool connecting!
+2026-12-08 10:55:29 [INFO] redis client had created!
+2026-12-08 10:55:29 [INFO] redis client had created!
+2026-12-08 10:55:29 [INFO] redis client had close!
+2026-12-08 10:55:51 [INFO] redis client init instance!
+2026-12-08 10:55:51 [INFO] redis client init!
+2026-12-08 10:55:51 [INFO] redis key had created test2_ping!
+2026-12-08 10:55:51 [INFO] redis pool connecting!
+2026-12-08 10:55:51 [INFO] redis client had created!
+2026-12-08 10:55:51 [INFO] redis client had created!
+2026-12-08 10:55:51 [INFO] redis client had close!
+2026-12-08 10:59:04 [INFO] redis client init instance!
+2026-12-08 10:59:04 [INFO] redis client init!
+2026-12-08 10:59:04 [INFO] redis key had created test2_ping!
+2026-12-08 10:59:04 [INFO] redis pool connecting!
+2026-12-08 10:59:04 [INFO] redis client had created!
+2026-12-08 10:59:04 [INFO] redis client had created!
+2026-12-08 10:59:04 [INFO] redis client had close!
+2026-12-08 15:00:43 [INFO] redis client init instance!
+2026-12-08 15:00:43 [INFO] redis client init!
+2026-12-08 15:00:58 [INFO] redis pool connecting!
+2026-12-08 15:00:58 [INFO] redis client had created!
+2026-12-08 15:00:58 [INFO] redis key had created trace_mess_trace_mess!
+2026-12-08 15:00:58 [INFO] redis client had created!
+2026-12-08 15:00:58 [INFO] redis client had created!
+2026-12-08 15:01:24 [INFO] redis client init instance!
+2026-12-08 15:01:24 [INFO] redis client init!
+2026-12-08 15:02:41 [INFO] redis client init instance!
+2026-12-08 15:02:41 [INFO] redis client init!
+2026-12-08 15:02:56 [INFO] redis client init instance!
+2026-12-08 15:02:56 [INFO] redis client init!
+2026-12-08 15:03:05 [INFO] redis pool connecting!
+2026-12-08 15:03:05 [INFO] redis client had created!
+2026-12-08 15:03:05 [INFO] redis client had created!
+2026-12-08 15:03:05 [INFO] redis key had created trace_mess_trace_mess!
+2026-12-08 15:03:05 [INFO] redis client had created!
+2026-12-08 15:03:05 [INFO] redis client had created!
+2026-12-08 15:04:02 [INFO] redis client init instance!
+2026-12-08 15:04:02 [INFO] redis client init!
+2026-12-08 15:04:56 [INFO] redis pool connecting!
+2026-12-08 15:04:56 [INFO] redis client had created!
+2026-12-08 15:04:56 [INFO] redis client had created!
+2026-12-08 15:04:56 [INFO] redis key had created trace_mess_trace_mess!
+2026-12-08 15:04:56 [INFO] redis client had created!
+2026-12-08 15:09:40 [INFO] redis client init instance!
+2026-12-08 15:09:40 [INFO] redis client init!
+2026-12-08 15:09:49 [INFO] redis pool connecting!
+2026-12-08 15:09:50 [INFO] redis client had created!
+2026-12-08 15:09:50 [INFO] redis client had created!
+2026-12-08 15:10:51 [INFO] redis client init instance!
+2026-12-08 15:10:51 [INFO] redis client init!
+2026-12-08 15:10:58 [INFO] redis pool connecting!
+2026-12-08 15:10:58 [INFO] redis client had created!
+2026-12-08 15:10:58 [INFO] redis client had created!
+2026-12-08 15:18:08 [INFO] redis client init instance!
+2026-12-08 15:18:08 [INFO] redis client init!
+2026-12-08 15:18:08 [INFO] redis pool connecting!
+2026-12-08 15:18:08 [INFO] redis client had created!
+2026-12-08 15:18:38 [INFO] redis client had created!
+2026-12-08 15:18:38 [INFO] redis key had created trace_mess_trace_mess!
+2026-12-08 15:18:38 [INFO] redis client had created!
+2026-12-08 15:18:38 [INFO] redis client had created!
+2026-12-08 15:18:52 [INFO] redis client had close!
+2026-12-08 15:19:30 [INFO] redis client init instance!
+2026-12-08 15:19:30 [INFO] redis client init!
+2026-12-08 15:19:30 [INFO] redis pool connecting!
+2026-12-08 15:19:30 [INFO] redis client had created!
+2026-12-08 15:19:39 [INFO] redis client had created!
+2026-12-08 15:19:39 [INFO] redis key had created trace_mess_trace_mess!
+2026-12-08 15:19:39 [INFO] redis client had created!
+2026-12-08 15:19:39 [INFO] redis client had created!
+2026-12-08 15:20:12 [INFO] redis client had created!
+2026-12-08 15:20:12 [INFO] redis client had created!
+2026-12-08 15:20:12 [INFO] redis key had created trace_mess_trace_mess!
+2026-12-08 15:20:12 [INFO] redis client had created!
+2026-12-08 15:20:12 [INFO] redis client had created!
+2026-12-08 15:21:02 [INFO] redis client init instance!
+2026-12-08 15:21:02 [INFO] redis client init!
+2026-12-08 15:21:02 [INFO] redis pool connecting!
+2026-12-08 15:21:02 [INFO] redis client had created!
+2026-12-08 15:21:20 [INFO] redis client had created!
+2026-12-08 15:21:20 [INFO] redis key had created trace_mess_trace_mess!
+2026-12-08 15:21:20 [INFO] redis client had created!
+2026-12-08 15:21:20 [INFO] redis client had created!
+2026-12-08 15:24:58 [INFO] redis client had created!
+2026-12-08 15:24:58 [INFO] redis client had created!
+2026-12-08 15:24:58 [INFO] redis key had created trace_mess_trace_mess!
+2026-12-08 15:24:58 [INFO] redis client had created!
+2026-12-08 15:24:58 [INFO] redis client had created!
+2026-12-08 15:26:05 [INFO] redis client had created!
+2026-12-08 15:26:05 [INFO] redis client had created!
+2026-12-08 15:26:05 [INFO] redis key had created trace_mess_trace_mess!
+2026-12-08 15:26:05 [INFO] redis client had created!
+2026-12-08 15:26:05 [INFO] redis client had created!
+2026-12-08 15:26:53 [INFO] redis client had created!
+2026-12-08 15:26:53 [INFO] redis client had created!
+2026-12-08 15:26:53 [INFO] redis key had created trace_mess_trace_mess!
+2026-12-08 15:26:53 [INFO] redis client had created!
+2026-12-08 15:26:53 [INFO] redis client had created!
+2026-12-08 15:27:50 [INFO] redis client had created!
+2026-12-08 15:27:50 [INFO] redis client had created!
+2026-12-08 15:27:50 [INFO] redis key had created trace_mess_trace_mess!
+2026-12-08 15:27:50 [INFO] redis client had created!
+2026-12-08 15:27:50 [INFO] redis client had created!
+2026-12-08 15:37:41 [INFO] redis client init instance!
+2026-12-08 15:37:41 [INFO] redis client init!
+2026-12-08 15:37:41 [INFO] redis pool connecting!
+2026-12-08 15:37:41 [INFO] redis client had created!
+2026-12-08 15:37:52 [INFO] redis client had created!
+2026-12-08 15:38:06 [INFO] redis key had created chat_history_chat_history!
+2026-12-08 15:38:06 [INFO] redis client had created!
+2026-12-08 15:38:21 [INFO] redis client had created!
+2026-12-08 15:38:36 [INFO] redis key had created chat_history_chat_history!
+2026-12-08 15:38:36 [INFO] redis client had created!
+2026-12-08 15:39:07 [INFO] redis client had created!
+2026-12-08 15:39:20 [INFO] redis key had created chat_history_chat_history!
+2026-12-08 15:39:20 [INFO] redis client had created!
+2026-12-08 15:39:45 [INFO] redis client had created!
+2026-12-08 15:39:59 [INFO] redis key had created chat_history_chat_history!
+2026-12-08 15:39:59 [INFO] redis client had created!
+2026-12-08 15:40:45 [INFO] redis client had created!
+2026-12-08 15:40:58 [INFO] redis key had created chat_history_chat_history!
+2026-12-08 15:40:58 [INFO] redis client had created!
+2026-12-08 15:41:41 [INFO] redis client had created!
+2026-12-08 15:41:54 [INFO] redis key had created chat_history_chat_history!
+2026-12-08 15:41:54 [INFO] redis client had created!
+2026-12-08 15:42:13 [INFO] redis client had created!
+2026-12-08 15:42:14 [INFO] redis key had created chat_history_chat_history!
+2026-12-08 15:42:14 [INFO] redis client had created!
+2026-12-08 15:42:39 [INFO] redis client had created!
+2026-12-08 15:42:55 [INFO] redis key had created chat_history_chat_history!
+2026-12-08 15:42:55 [INFO] redis client had created!
+2026-12-08 15:44:08 [INFO] redis client init instance!
+2026-12-08 15:44:08 [INFO] redis client init!
+2026-12-08 15:44:08 [INFO] redis pool connecting!
+2026-12-08 15:44:08 [INFO] redis client had created!
+2026-12-08 15:44:14 [INFO] redis client had created!
+2026-12-08 15:44:33 [INFO] redis client init instance!
+2026-12-08 15:44:33 [INFO] redis client init!
+2026-12-08 15:44:33 [INFO] redis pool connecting!
+2026-12-08 15:44:33 [INFO] redis client had created!
+2026-12-08 15:44:45 [INFO] redis client had created!
+2026-12-08 15:44:58 [INFO] redis key had created chat_history_chat_history!
+2026-12-08 15:44:58 [INFO] redis client had created!
+2026-12-08 15:45:59 [INFO] redis client init instance!
+2026-12-08 15:45:59 [INFO] redis client init!
+2026-12-08 15:45:59 [INFO] redis pool connecting!
+2026-12-08 15:45:59 [INFO] redis client had created!
+2026-12-08 15:47:06 [INFO] redis client had created!
+2026-12-08 15:47:20 [INFO] redis key had created chat_history_chat_history!
+2026-12-08 15:47:20 [INFO] redis client had created!
+2026-12-08 15:47:44 [INFO] redis client had created!
+2026-12-08 15:47:58 [INFO] redis key had created chat_history_chat_history!
+2026-12-08 15:47:58 [INFO] redis client had created!
+2026-12-08 15:49:36 [INFO] redis client had created!
+2026-12-08 15:49:39 [INFO] redis key had created chat_history_chat_history!
+2026-12-08 15:49:39 [INFO] redis client had created!
+2026-12-08 15:52:56 [INFO] redis client had created!
+2026-12-08 15:52:58 [INFO] redis key had created chat_history_chat_history!
+2026-12-08 15:52:58 [INFO] redis client had created!
+2026-12-08 15:53:08 [INFO] redis client had created!
+2026-12-08 15:53:09 [INFO] redis key had created chat_history_chat_history!
+2026-12-08 15:53:09 [INFO] redis client had created!
